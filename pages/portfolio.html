@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Start</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+    <link rel="stylesheet" href="../styles/portfolio.css" />
+  </head>
+  <body>
+    <header>
+      <section class="box-head-1">
+        <section class="head-1">
+          <div class="logo">
+            <img
+              class="logo-img"
+              src="../assets/logos/Group 1.svg"
+              alt="Start Logo"
+            />
+            <p class="logo-write">Start</p>
+          </div>
+          <div>
+            <nav class="nav" id="nav">
+              <ul class="menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./portfolio.html">Portfolio</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+              </ul>
+            </nav>
+            <div class="hamburger" onclick="toggleMenu()">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </section>
+      </section>
+    </header>
+
+    <main>
+      <!-- Portfolio Header Section -->
+      <section class="main-1">
+        <div class="portfolio">
+          <div class="portfolio-1">
+            <h5>WORK</h5>
+          </div>
+          <div class="portfolio-2">
+            <p>Portfolio</p>
+          </div>
+          <div class="portfolio-3">
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio Grid Section -->
+      <section class="portfolio-section">
+        <div class="portfolio-grid">
+          <!-- Row 1 -->
+          <div class="portfolio-item">
+            <img src="../assets/images/page1.svg" alt="Landing Page Project" />
+            <div class="portfolio-overlay">
+              <h3>Landing Page</h3>
+              <p>Web Design</p>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <img src="../assets/images/page2.svg" alt="Web Design Project" />
+            <div class="portfolio-overlay">
+              <h3>Web Design</h3>
+              <p>UI/UX Design</p>
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="portfolio-item">
+            <img src="../assets/images/page3.svg" alt="Rocket Start Project" />
+            <div class="portfolio-overlay">
+              <h3>Rocket Start</h3>
+              <p>Business</p>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <img src="../assets/images/page4.svg" alt="Shopping Project" />
+            <div class="portfolio-overlay">
+              <h3>Shopping</h3>
+              <p>E-commerce</p>
+            </div>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="portfolio-item">
+            <img
+              src="../assets/images/page5.svg"
+              alt="Geometric Shapes Project"
+            />
+            <div class="portfolio-overlay">
+              <h3>Geometric Shapes</h3>
+              <p>Design</p>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <img src="../assets/images/page6.svg" alt="Celebrate Project" />
+            <div class="portfolio-overlay">
+              <h3>Celebrate</h3>
+              <p>Events</p>
+            </div>
+          </div>
+
+          <!-- Row 4 -->
+          <div class="portfolio-item">
+            <img src="../assets/images/page7.svg" alt="Halloween Project" />
+            <div class="portfolio-overlay">
+              <h3>Halloween</h3>
+              <p>Seasonal</p>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <img
+              src="../assets/images/page8.svg"
+              alt="Virtual Conference Project"
+            />
+            <div class="portfolio-overlay">
+              <h3>Virtual Conference</h3>
+              <p>Events</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Load More Button -->
+        <div class="btn-load-more">
+          <button class="btn-portfolio">Load More</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <section>
+        <div class="logo-app">
+          <div class="logo-band">
+            <div class="logo-footer">
+              <img src="../assets/logos/facebook-mini.svg" alt="Facebook" />
+              <img src="../assets/logos/insta-mini.svg" alt="Instagram" />
+              <img src="../assets/logos/twitter-mini.svg" alt="Twitter" />
+              <img src="../assets/logos/pinteres-mini.svg" alt="Pinterest" />
+              <img src="../assets/logos/tiktok-mini.svg" alt="TikTok" />
+              <img src="../assets/logos/whtasapp-mini.svg" alt="WhatsApp" />
+              <img src="../assets/logos/youtube-mini.svg" alt="YouTube" />
+            </div>
+            <div class="copyrighting">
+              <p>© Start, 2022. All rights reserved.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const nav = document.getElementById("nav");
+        nav.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
